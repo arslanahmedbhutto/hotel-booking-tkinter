@@ -1,0 +1,4 @@
+__pycache__/
+.pytest_cache/
+hotel_data.json
+hotel_data.json.tmp
